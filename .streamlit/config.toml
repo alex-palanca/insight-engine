@@ -1,0 +1,48 @@
+[theme]
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseRadius = "6px"
+buttonRadius = "6px"
+showSidebarBorder = true
+showWidgetBorder = true
+linkUnderline = false
+
+[theme.dark]
+primaryColor = "#D96B43"
+backgroundColor = "#141413"
+secondaryBackgroundColor = "#1B1B19"
+textColor = "#ECEAE4"
+borderColor = "#2C2B27"
+linkColor = "#D96B43"
+codeBackgroundColor = "#10100F"
+codeTextColor = "#B5B1A8"
+dataframeBorderColor = "#2C2B27"
+dataframeHeaderBackgroundColor = "#22221F"
+
+[theme.dark.sidebar]
+backgroundColor = "#10100F"
+secondaryBackgroundColor = "#1B1B19"
+textColor = "#ECEAE4"
+borderColor = "#23221F"
+
+[theme.light]
+primaryColor = "#B84A27"
+backgroundColor = "#F6F3EC"
+secondaryBackgroundColor = "#FCFBF8"
+textColor = "#1A1917"
+borderColor = "#DED9CE"
+linkColor = "#B84A27"
+codeBackgroundColor = "#EFECE4"
+codeTextColor = "#4A4741"
+dataframeBorderColor = "#DED9CE"
+dataframeHeaderBackgroundColor = "#EFECE4"
+
+[theme.light.sidebar]
+backgroundColor = "#EFECE4"
+secondaryBackgroundColor = "#FCFBF8"
+textColor = "#1A1917"
+borderColor = "#DED9CE"
+
+[client]
+toolbarMode = "viewer"
